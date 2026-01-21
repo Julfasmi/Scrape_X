@@ -1,0 +1,20 @@
+[
+    {
+      "name": "auth_token",
+      "value": "auth_tokenxxxx...",
+      "domain": ".x.com",
+      "path": "/"
+    },
+    {
+      "name": "ct0",
+      "value": "ct0xxxx...",
+      "domain": ".x.com",
+      "path": "/"
+    },
+    {
+      "name": "lang",
+      "value": "id",
+      "domain": "x.com",
+      "path": "/"
+    }
+]
